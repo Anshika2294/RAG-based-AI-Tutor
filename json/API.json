@@ -1,0 +1,412 @@
+[
+    {
+        "start": 0.0,
+        "end": 3.12,
+        "text": " API application programming interface."
+    },
+    {
+        "start": 3.12,
+        "end": 7.12,
+        "text": " A term that's way too long for what it does, which is just connect apps together."
+    },
+    {
+        "start": 7.76,
+        "end": 11.120000000000001,
+        "text": " This is the only video you'll ever need about APIs after this."
+    },
+    {
+        "start": 11.120000000000001,
+        "end": 12.4,
+        "text": " You're going to understand everything."
+    },
+    {
+        "start": 12.4,
+        "end": 15.76,
+        "text": " I'll also give you some examples of how you can build cool apps using APIs."
+    },
+    {
+        "start": 15.76,
+        "end": 16.96,
+        "text": " So let's get started."
+    },
+    {
+        "start": 16.96,
+        "end": 21.84,
+        "text": " APIs just connect apps together and you can think of an app as just some code running on a server."
+    },
+    {
+        "start": 21.84,
+        "end": 25.92,
+        "text": " Now you can connect a bunch of small apps into one large app, like a puzzle,"
+    },
+    {
+        "start": 25.92,
+        "end": 28.48,
+        "text": " and the parts where they connect are APIs."
+    },
+    {
+        "start": 28.48,
+        "end": 32.8,
+        "text": " For example, when you book an Uber trip, and this is a company I use to work for as a programmer,"
+    },
+    {
+        "start": 32.8,
+        "end": 36.64,
+        "text": " it might seem like one app to you, but there's actually hundreds of different apps running"
+    },
+    {
+        "start": 36.64,
+        "end": 38.08,
+        "text": " after you book that trip."
+    },
+    {
+        "start": 38.08,
+        "end": 39.52,
+        "text": " One app is for your payment."
+    },
+    {
+        "start": 39.52,
+        "end": 44.0,
+        "text": " One calculates your current location, and then one handles the review you leave at the end of the trip."
+    },
+    {
+        "start": 44.0,
+        "end": 49.2,
+        "text": " And for each of these apps, there's probably a team of full-time software engineers in charge of it."
+    },
+    {
+        "start": 49.2,
+        "end": 50.96,
+        "text": " Let's just take a look at the review app."
+    },
+    {
+        "start": 51.44,
+        "end": 57.84,
+        "text": " To work this app needs some data, who took the ride, who the driver was, and how many stars you left."
+    },
+    {
+        "start": 57.84,
+        "end": 60.64,
+        "text": " This data is what plugs into the API."
+    },
+    {
+        "start": 60.64,
+        "end": 66.72,
+        "text": " If the puzzle piece fits, aka the required data is received, then this app can do its job."
+    },
+    {
+        "start": 66.72,
+        "end": 70.48,
+        "text": " We can also call the shape of this puzzle piece the API definition."
+    },
+    {
+        "start": 70.48,
+        "end": 74.08000000000001,
+        "text": " Now it works in exactly the same way when you fill out a form on a website."
+    },
+    {
+        "start": 74.08000000000001,
+        "end": 78.16,
+        "text": " There's required fields for user name and password, and if you don't have both,"
+    },
+    {
+        "start": 78.16,
+        "end": 81.36,
+        "text": " then the form is not going to submit because the piece doesn't fit."
+    },
+    {
+        "start": 81.36,
+        "end": 86.96000000000001,
+        "text": " These kinds of forms are part of the UI or user interface, and notice the word interface is the same."
+    },
+    {
+        "start": 87.84,
+        "end": 91.36,
+        "text": " So, UIs work for the user, and APIs work for code."
+    },
+    {
+        "start": 91.36,
+        "end": 95.04,
+        "text": " Now, in the login form example, you have the UI, which connects to your front-end code."
+    },
+    {
+        "start": 95.04,
+        "end": 100.72,
+        "text": " But to check your password, it also has to connect to your back end through an API."
+    },
+    {
+        "start": 100.72,
+        "end": 106.08000000000001,
+        "text": " In this case, that API has the same shape as the UI, expecting that user name and the password field."
+    },
+    {
+        "start": 106.08000000000001,
+        "end": 109.84,
+        "text": " So, this data will pass through the UI, and then the API."
+    },
+    {
+        "start": 109.84,
+        "end": 114.16,
+        "text": " So, over here, this is our back end, and we just connected to the login part of our API."
+    },
+    {
+        "start": 114.16,
+        "end": 117.04,
+        "text": " But APIs usually have multiple pieces you can connect to."
+    },
+    {
+        "start": 117.04,
+        "end": 121.76,
+        "text": " For example, the shape of login is user and password, but you can have a piece for"
+    },
+    {
+        "start": 121.76,
+        "end": 127.52000000000001,
+        "text": " forgot password that expects just an email, and you can have another piece for creating an account."
+    },
+    {
+        "start": 128.24,
+        "end": 130.8,
+        "text": " Each of these pieces, we can also call an endpoint."
+    },
+    {
+        "start": 131.44,
+        "end": 134.64000000000001,
+        "text": " Okay, now pretty much every back end has an API for its front end,"
+    },
+    {
+        "start": 134.64000000000001,
+        "end": 139.84,
+        "text": " though it's not too much extra work to make this API accessible to the public."
+    },
+    {
+        "start": 139.84,
+        "end": 142.48000000000002,
+        "text": " This makes the API usable by developers."
+    },
+    {
+        "start": 143.04000000000002,
+        "end": 145.76,
+        "text": " So, you're watching this video on YouTube through the user interface,"
+    },
+    {
+        "start": 145.76,
+        "end": 148.95999999999998,
+        "text": " and you might be aware that YouTube also has a public API."
+    },
+    {
+        "start": 148.95999999999998,
+        "end": 153.76,
+        "text": " So, right now, you're getting the name, thumbnail, and file for this video through your user interface."
+    },
+    {
+        "start": 154.39999999999998,
+        "end": 157.12,
+        "text": " But you could also get it through the API by writing some code."
+    },
+    {
+        "start": 157.12,
+        "end": 160.72,
+        "text": " The thing is though, APIs like YouTube, they can't just make things 100% open,"
+    },
+    {
+        "start": 160.72,
+        "end": 162.07999999999998,
+        "text": " or people can abuse this."
+    },
+    {
+        "start": 162.79999999999998,
+        "end": 166.0,
+        "text": " They can spam and basically overload a server until it shuts down."
+    },
+    {
+        "start": 166.0,
+        "end": 167.68,
+        "text": " That's where the API key comes in."
+    },
+    {
+        "start": 168.64,
+        "end": 173.92,
+        "text": " Think of it like a username and a password combined that uniquely identifies you."
+    },
+    {
+        "start": 173.92,
+        "end": 178.0,
+        "text": " So, if YouTube wanted to, they could see all the data you're requesting."
+    },
+    {
+        "start": 178.0,
+        "end": 181.28,
+        "text": " They also set up rules around how many requests you can send per hour."
+    },
+    {
+        "start": 181.28,
+        "end": 184.16,
+        "text": " I believe for YouTube, it's around 200 an hour."
+    },
+    {
+        "start": 184.16,
+        "end": 186.95999999999998,
+        "text": " For public APIs, though, YouTube is just the beginning."
+    },
+    {
+        "start": 186.95999999999998,
+        "end": 188.64,
+        "text": " There's APIs for pretty much everything."
+    },
+    {
+        "start": 188.64,
+        "end": 192.72,
+        "text": " When you get into the Google Drive sheets and Gmail APIs,"
+    },
+    {
+        "start": 192.72,
+        "end": 195.2,
+        "text": " you can start to actually automate a lot of your job."
+    },
+    {
+        "start": 196.07999999999998,
+        "end": 199.67999999999998,
+        "text": " For example, automating that really repetitive boring work report"
+    },
+    {
+        "start": 199.67999999999998,
+        "end": 202.48,
+        "text": " by running a Google Drive script that does it for you."
+    },
+    {
+        "start": 202.48,
+        "end": 206.16,
+        "text": " You can not only do that, but you can send it to your boss using the Gmail API."
+    },
+    {
+        "start": 206.16,
+        "end": 209.2,
+        "text": " You can start to see that you can glue together multiple APIs"
+    },
+    {
+        "start": 209.2,
+        "end": 211.44,
+        "text": " with your custom code as the glue."
+    },
+    {
+        "start": 211.44,
+        "end": 213.51999999999998,
+        "text": " You can use one action as a trigger for another."
+    },
+    {
+        "start": 213.51999999999998,
+        "end": 216.48,
+        "text": " For example, you can connect a new post in a Facebook group"
+    },
+    {
+        "start": 216.48,
+        "end": 218.72,
+        "text": " to publish that to your Slack channel."
+    },
+    {
+        "start": 219.28,
+        "end": 220.56,
+        "text": " Okay, so that all sounds pretty cool,"
+    },
+    {
+        "start": 220.56,
+        "end": 223.04,
+        "text": " but how exactly do you know how to use an API,"
+    },
+    {
+        "start": 223.04,
+        "end": 225.76,
+        "text": " or what shape the piece of the puzzle is?"
+    },
+    {
+        "start": 225.76,
+        "end": 229.28,
+        "text": " Well, that's where API docs or documentation comes into play."
+    },
+    {
+        "start": 229.28,
+        "end": 231.83999999999997,
+        "text": " You kind of have to read up and understand the API."
+    },
+    {
+        "start": 231.84,
+        "end": 235.84,
+        "text": " So there is overhead involved in starting to use each API."
+    },
+    {
+        "start": 235.84,
+        "end": 239.12,
+        "text": " So connecting multiple together, getting API keys, reading the docs."
+    },
+    {
+        "start": 239.12,
+        "end": 241.04,
+        "text": " Well, that probably sounds like a lot of work."
+    },
+    {
+        "start": 241.04,
+        "end": 243.44,
+        "text": " And it kind of is, it does take time to set this up."
+    },
+    {
+        "start": 243.44,
+        "end": 247.12,
+        "text": " But there's amazing tools like Zapier that allow you to connect APIs together"
+    },
+    {
+        "start": 247.12,
+        "end": 248.48000000000002,
+        "text": " with absolutely no code."
+    },
+    {
+        "start": 248.48000000000002,
+        "end": 251.44,
+        "text": " And even if you can't write code, you can use a tool like Zapier"
+    },
+    {
+        "start": 251.44,
+        "end": 253.44,
+        "text": " to just do some amazing automation."
+    },
+    {
+        "start": 253.44,
+        "end": 255.2,
+        "text": " So I really recommend checking it out."
+    },
+    {
+        "start": 255.2,
+        "end": 259.04,
+        "text": " And it's absolutely free to get started and start playing around with a tool like that"
+    },
+    {
+        "start": 259.04,
+        "end": 260.8,
+        "text": " and not sponsored, by the way."
+    },
+    {
+        "start": 260.8,
+        "end": 263.68,
+        "text": " Anyway, that should give you a really good understanding of APIs."
+    },
+    {
+        "start": 263.68,
+        "end": 267.92,
+        "text": " Just think of them as an interface for your code instead of an interface for the user."
+    },
+    {
+        "start": 267.92,
+        "end": 271.6,
+        "text": " And if you have any interesting app ideas for connecting APIs together,"
+    },
+    {
+        "start": 271.6,
+        "end": 272.96000000000004,
+        "text": " let me know in a comment below."
+    },
+    {
+        "start": 272.96000000000004,
+        "end": 275.6,
+        "text": " With that said, hope you learned something, and I'll catch you soon."
+    }
+]
