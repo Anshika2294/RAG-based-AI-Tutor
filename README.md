@@ -1,5 +1,6 @@
-🎥 Video-Based Question Answering System (RAG)
-📌 Overview
+# Video-Based Question Answering System (RAG)
+
+## Overview
 
 This project implements a video-grounded Question Answering system using Retrieval-Augmented Generation (RAG).
 It allows users to ask natural language questions about a long educational video and receive:
@@ -10,7 +11,8 @@ It allows users to ask natural language questions about a long educational video
 
 ❌ No hallucinated or out-of-context information
 
-🧠 Key Idea
+ 
+## Key Idea
 
 Large Language Models (LLMs) are powerful but do not know where their answers come from.
 This project solves that problem by:
@@ -23,7 +25,7 @@ This project solves that problem by:
 
 This makes the system trustworthy, explainable, and educational.
 
-
+## System Architecture
 
 ```mermaid
 flowchart TD
@@ -40,4 +42,15 @@ flowchart TD
     I --> J[Prompt Builder]
     J --> K[Ollama LLM]
     K --> L[Answer + Time Range]
+
+
+
+## Technologies Used
+
+| Component | Technology |
+|----------|-----------|
+| Retrieval Model | SentenceTransformer (all-MiniLM-L6-v2) |
+| Similarity Metric | Cosine Similarity |
+| LLM | Ollama (llama3.x) |
+| Language | Python |
 
