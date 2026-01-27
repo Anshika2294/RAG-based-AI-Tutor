@@ -1,74 +1,15 @@
-# RAG-based-AI-Tutor
-┌───────────────────────────────┐
-│         YouTube Video         │
-│    │
-└───────────────┬───────────────┘
-                │
-                ▼
-┌───────────────────────────────┐
-│        Video Transcript       │
-│ (Subtitles with timestamps)  │
-└───────────────┬───────────────┘
-                │
-                ▼
-┌───────────────────────────────┐
-│     Transcript Chunking       │
-│  - text                       │
-│  - start time (seconds)       │
-│  - end time (seconds)         │
-└───────────────┬───────────────┘
-                │
-                ▼
-┌───────────────────────────────┐
-│   SentenceTransformer Model   │
-│   (all-MiniLM-L6-v2)          │
-│   → Text Embeddings (384d)    │
-└───────────────┬───────────────┘
-                │
-                ▼
-┌───────────────────────────────┐
-│     Vector Index (joblib)     │
-│  - embeddings.joblib          │
-│  - chunks_df.joblib           │
-└───────────────┬───────────────┘
-                │
-        (QUERY TIME / )
-                │
-                ▼
-┌───────────────────────────────┐
-│        User Question          │
-│  “What is tuple in Python?”  │
-└───────────────┬───────────────┘
-                │
-                ▼
-┌───────────────────────────────┐
-│   Question Embedding          │
-│   (SentenceTransformer)       │
-└───────────────┬───────────────┘
-                │
-                ▼
-┌───────────────────────────────┐
-│  Cosine Similarity Search     │
-│  (Top-K Relevant Chunks)      │
-└───────────────┬───────────────┘
-                │
-                ▼
-┌───────────────────────────────┐
-│        Prompt Builder         │
-│  - Question                   │
-│  - Retrieved transcript       │
-│  - Instructions               │
-└───────────────┬───────────────┘
-                │
-                ▼
-┌───────────────────────────────┐
-│      Ollama LLM (llama3.x)    │
-│  → Natural language answer    │
-└───────────────┬───────────────┘
-                │
-                ▼
-┌───────────────────────────────┐
-│   Final Output to User        │
-│  - Answer                     │
-│  - Video time range (mm:ss)   │
-└───────────────────────────────┘
+```mermaid
+flowchart TD
+    A[YouTube Video<br/>Python One Shot] --> B[Transcript]
+    B --> C[Chunking<br/>with start/end time]
+    C --> D[SentenceTransformer<br/>Embeddings]
+    D --> E[Vector Store<br/>joblib]
+    
+    F[User Question] --> G[Question Embedding]
+    G --> H[Cosine Similarity]
+    E --> H
+    
+    H --> I[Top-K Relevant Chunks]
+    I --> J[Prompt Builder]
+    J --> K[Ollama LLM]
+    K --> L[Answer + Time Range]
