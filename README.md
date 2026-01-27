@@ -1,26 +1,29 @@
-Video-Based Question Answering System (RAG)
-Overview
+🎥 Video-Based Question Answering System (RAG)
+📌 Overview
 
 This project implements a video-grounded Question Answering system using Retrieval-Augmented Generation (RAG).
 It allows users to ask natural language questions about a long educational video and receive:
 
-A clear, human-like answer
+✅ A clear, human-like answer
 
-Key Idea
-The exact video time range where the concept is explained
+⏱️ The exact video time range where the concept is explained
 
-No hallucinated or out-of-context information
+❌ No hallucinated or out-of-context information
+
+🧠 Key Idea
 
 Large Language Models (LLMs) are powerful but do not know where their answers come from.
 This project solves that problem by:
 
-Retrieving only relevant video transcript segments
+1.Retrieving only relevant video transcript segments
 
-Passing them to an LLM with a strict prompt
+2.Passing them to an LLM with a strict prompt
 
-Showing exact timestamps for attribution
+3.Showing exact timestamps for attribution
 
 This makes the system trustworthy, explainable, and educational.
+
+
 
 ```mermaid
 flowchart TD
