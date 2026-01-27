@@ -26,7 +26,6 @@ This project solves that problem by:
 This makes the system trustworthy, explainable, and educational.
 
 ## System Architecture
-
 ```mermaid
 flowchart TD
     A[YouTube Video<br/>Python One Shot] --> B[Transcript]
@@ -43,14 +42,4 @@ flowchart TD
     J --> K[Ollama LLM]
     K --> L[Answer + Time Range]
 
-
-
-## Technologies Used
-
-| Component | Technology |
-|----------|-----------|
-| Retrieval Model | SentenceTransformer (all-MiniLM-L6-v2) |
-| Similarity Metric | Cosine Similarity |
-| LLM | Ollama (llama3.x) |
-| Language | Python |
 
