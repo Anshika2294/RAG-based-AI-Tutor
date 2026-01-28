@@ -41,17 +41,7 @@ flowchart TD
     H --> I[Top-K Relevant Chunks]
     I --> J[Prompt Builder]
     J --> K[Ollama LLM]
-    K --> L[Answer + Time Range]'''
-
-
-
-
-
-
-
-
-
-
+    K --> L[Answer + Time Range]
 
 
 
