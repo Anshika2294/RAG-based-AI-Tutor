@@ -1,0 +1,9 @@
+No worries if you're still trying to understand tuples! In Apna College's Python One Shot tutorial, we've actually covered tuples already!
+
+Let's jump straight to the part where Shraddha explains tuples. If you want to see exactly what she says about tuples, I can guide you.
+
+We have a chunk of video from 3 minutes and 32 seconds (3852.02) to 3 minutes and 34 seconds (4024.02). 
+
+If you'd like to watch the video yourself, go to that time range. You'll see Shraddha explaining tuples there!
+
+Hope this helps clarify things!
