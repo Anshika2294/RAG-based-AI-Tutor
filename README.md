@@ -43,6 +43,7 @@ flowchart TD
     J --> K[Ollama LLM]
     K --> L[Answer + Time Range]
 
+<img width="1395" height="356" alt="Screenshot from 2026-02-07 03-19-58" src="https://github.com/user-attachments/assets/abc04ce5-6789-445f-873e-52381289e990" />
 
 
 
